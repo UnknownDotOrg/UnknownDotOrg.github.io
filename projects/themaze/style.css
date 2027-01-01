@@ -1,0 +1,28 @@
+
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 50px 20px;
+}
+
+h1 {
+    font-size: 48px;
+    letter-spacing: 8px;
+}
+
+a {
+    display: inline-block;
+    color: white;
+    background-color: #292929;
+    padding: 12px 24px;
+    margin: 10px;
+    text-decoration: none;
+    border: 1px solid #555;
+}
+
+a:hover {
+    background-color: #444;
+}
